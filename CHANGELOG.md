@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.5.0 - 2026-11-28
 
 - The Python analyzer, from an audit, reads what Python reads in these cases:
   - A name only a list, set or dict comprehension binds, read outside it in a
